@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T07:21:47.460699Z",
+  "generated_at": "2026-12-04T14:52:37.821431Z",
   "generator": {
     "name": "tool-github-export",
     "version": "0.1.0"
@@ -16,16 +16,177 @@
     }
   ],
   "stats": {
-    "total": 135,
-    "public": 135,
+    "total": 136,
+    "public": 136,
     "private": 0,
     "by_category": {
-      "project": 124,
+      "project": 125,
       "tool": 6,
       "org-infra": 5
     }
   },
   "repositories": [
+    {
+      "name": "session-voice",
+      "full_name": "DevArtsLab/session-voice",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Session Voice",
+      "description": "Voice companion for long sessions: ElevenLabs Conversational AI spoken breakdowns plus realtime Scribe transcription.",
+      "url": "https://github.com/DevArtsLab/session-voice",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [
+        "conversational-ai",
+        "elevenlabs",
+        "fastapi",
+        "voice"
+      ],
+      "primary_language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 14173,
+          "percentage": 48.18
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 8543,
+          "percentage": 29.04
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 6290,
+          "percentage": 21.38
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 410,
+          "percentage": 1.39
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 26,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-12-04T09:28:44Z",
+      "updated_at": "2026-12-04T09:30:52Z",
+      "pushed_at": "2026-12-04T09:28:49Z",
+      "image_url": "https://opengraph.githubassets.com/e373edac206fb49783dbdb17af7ca70854c00245c86f1e85bb866cca5969d30b/DevArtsLab/session-voice"
+    },
+    {
+      "name": "facebook-tailwind",
+      "full_name": "AmirhosseinOlyaei/facebook-tailwind",
+      "owner": "AmirhosseinOlyaei",
+      "owner_type": "User",
+      "display_name": "Facebook Tailwind",
+      "description": "Facebook clone in Tailwind CSS",
+      "url": "https://github.com/AmirhosseinOlyaei/facebook-tailwind",
+      "homepage": "https://facebook-tailwind-wine.vercel.app",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [
+        "html",
+        "javascript",
+        "tailwindcss"
+      ],
+      "primary_language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 32420,
+          "percentage": 70.11
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 13652,
+          "percentage": 29.52
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 167,
+          "percentage": 0.36
+        }
+      ],
+      "stars": 1,
+      "forks": 0,
+      "watchers": 1,
+      "open_issues": 0,
+      "size_kb": 443,
+      "is_fork": false,
+      "is_archived": true,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2023-01-21T03:05:59Z",
+      "updated_at": "2026-12-04T03:22:56Z",
+      "pushed_at": "2026-12-04T03:22:23Z",
+      "image_url": "https://opengraph.githubassets.com/12d30ea6b3ddf514bcaa85d7f6e7a871f35f338638905bc842c70e879cf64067/AmirhosseinOlyaei/facebook-tailwind"
+    },
+    {
+      "name": "tool-github-export",
+      "full_name": "DevArtsLab/tool-github-export",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "GitHub Export",
+      "description": "Export GitHub repository metadata to versioned JSON for downstream consumers (directory, portfolio, resume builder)",
+      "url": "https://github.com/DevArtsLab/tool-github-export",
+      "visibility": "public",
+      "category": "tool",
+      "featured": true,
+      "tags": [
+        "cli",
+        "developer-tools",
+        "github-api",
+        "graphql",
+        "json",
+        "python",
+        "tool"
+      ],
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 34728,
+          "percentage": 62.09
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 21201,
+          "percentage": 37.91
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 274,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-10-03T23:50:19Z",
+      "updated_at": "2026-11-12T01:35:33Z",
+      "pushed_at": "2026-12-03T07:21:49Z",
+      "image_url": "https://opengraph.githubassets.com/2bce02e13e85ad4890f1bf7edf14cfdd148d0e3f741fbfdd5452c3c021f17de8/DevArtsLab/tool-github-export"
+    },
     {
       "name": "perscholas-ai-hub",
       "full_name": "AmirhosseinOlyaei/perscholas-ai-hub",
@@ -165,56 +326,6 @@
       "updated_at": "2026-11-26T02:35:43Z",
       "pushed_at": "2026-12-02T21:12:07Z",
       "image_url": "https://opengraph.githubassets.com/aa139c3f51fccd7fda709003c46ed52e122496f33309bb8ee94e3b2df62077bc/DevArtsLab/agent-skills"
-    },
-    {
-      "name": "tool-github-export",
-      "full_name": "DevArtsLab/tool-github-export",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "GitHub Export",
-      "description": "Export GitHub repository metadata to versioned JSON for downstream consumers (directory, portfolio, resume builder)",
-      "url": "https://github.com/DevArtsLab/tool-github-export",
-      "visibility": "public",
-      "category": "tool",
-      "featured": true,
-      "tags": [
-        "cli",
-        "developer-tools",
-        "github-api",
-        "graphql",
-        "json",
-        "python",
-        "tool"
-      ],
-      "primary_language": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 34728,
-          "percentage": 62.09
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 21201,
-          "percentage": 37.91
-        }
-      ],
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 273,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-10-03T23:50:19Z",
-      "updated_at": "2026-11-12T01:35:33Z",
-      "pushed_at": "2026-12-02T02:30:21Z",
-      "image_url": "https://opengraph.githubassets.com/2bce02e13e85ad4890f1bf7edf14cfdd148d0e3f741fbfdd5452c3c021f17de8/DevArtsLab/tool-github-export"
     },
     {
       "name": "algorithms-ctd",
@@ -5941,58 +6052,6 @@
       "updated_at": "2026-09-28T02:43:09Z",
       "pushed_at": "2023-02-06T02:22:53Z",
       "image_url": "https://opengraph.githubassets.com/352399d8c6dd423f7c9b4798ba8ca9fd1401c65bf413b78347cc323771acd427/AmirhosseinOlyaei/msimbo-todo"
-    },
-    {
-      "name": "facebook-tailwind",
-      "full_name": "AmirhosseinOlyaei/facebook-tailwind",
-      "owner": "AmirhosseinOlyaei",
-      "owner_type": "User",
-      "display_name": "Facebook Tailwind",
-      "description": "Facebook clone in Tailwind CSS",
-      "url": "https://github.com/AmirhosseinOlyaei/facebook-tailwind",
-      "homepage": "https://facebook-tailwind-wine.vercel.app",
-      "visibility": "public",
-      "category": "project",
-      "featured": false,
-      "tags": [
-        "html",
-        "javascript",
-        "tailwindcss"
-      ],
-      "primary_language": "HTML",
-      "languages": [
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 32420,
-          "percentage": 70.11
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 13652,
-          "percentage": 29.52
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 167,
-          "percentage": 0.36
-        }
-      ],
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "open_issues": 0,
-      "size_kb": 407,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2023-01-21T03:05:59Z",
-      "updated_at": "2026-11-04T06:14:43Z",
-      "pushed_at": "2023-02-06T02:16:46Z",
-      "image_url": "https://opengraph.githubassets.com/2dce642ee118f2b1982fe842aa8817066b5c76fa013160f5aea53b41fcf62990/AmirhosseinOlyaei/facebook-tailwind"
     },
     {
       "name": "js-form-validation",
