@@ -9,9 +9,23 @@ permissions:
 
 jobs:
   merge:
-    if: github.event.review.state == 'approved' && contains(fromJSON('["AmirhosseinOlyaei","devin-review[bot]","devin-ai-integration[bot]"]'), github.event.review.user.login)
+    if: github.event.review.state == 'approved' && vars.TRUSTED_APPROVERS != ''
     runs-on: ubuntu-latest
     steps:
+      - name: Check approver trust
+        env:
+          APPROVERS: ${{ vars.TRUSTED_APPROVERS }}
+          REVIEWER: ${{ github.event.review.user.login }}
+        run: |
+          echo "$APPROVERS" | jq -e 'type == "array"' >/dev/null || {
+            echo "TRUSTED_APPROVERS must be a JSON array of logins"
+            exit 1
+          }
+          echo "$APPROVERS" | jq -e --arg r "$REVIEWER" 'index($r)' >/dev/null || {
+            echo "$REVIEWER is not a trusted approver"
+            exit 1
+          }
+
       - uses: actions/create-github-app-token@v2
         id: app-token
         with:
