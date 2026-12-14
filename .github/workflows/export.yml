@@ -40,7 +40,7 @@ jobs:
 
       - name: Commit public export
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.GH_EXPORT_TOKEN }}
         run: |
           set -e
           git config user.name "github-actions[bot]"
