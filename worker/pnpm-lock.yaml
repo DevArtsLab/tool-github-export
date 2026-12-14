@@ -168,13 +168,13 @@ importers:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20261003.1
-        version: 5.20261003.1
+        version: 5.20261205.1
       typescript:
         specifier: ^5.5.0
         version: 5.9.3
       wrangler:
-        specifier: ^4.147.0
-        version: 4.171.1(@cloudflare/workers-types@5.20261003.1)(@types/node@18.19.130)
+        specifier: ^4.171.1
+        version: 4.171.1(@cloudflare/workers-types@5.20261205.1)(@types/node@18.19.130)
 
 packages:
 
@@ -221,8 +221,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@cloudflare/workers-types@5.20261003.1':
-    resolution: {integrity: sha512-Uii0J5qUd/R6lIDK/u0Sw8dEi7oI3ljXw7EDybuPntoXg2Yy5Y9H9UeNQ5R87oQ/Q4jq6uEJmYOOFQ3Z7C94lA==}
+  '@cloudflare/workers-types@5.20261205.1':
+    resolution: {integrity: sha512-6TPtZEco0Ez3ZVBLf0wf3dz1ZZhTNUmRQS/sO8poe7Q9wx9N7I3/NFdBw+yzFbzM4XDU0XsHEYtBGWrtzE9xxQ==}
 
   '@cloudflare/workers-utils@0.62.0':
     resolution: {integrity: sha512-yGG24Wt9gvUckpe+BpseyKWt+q1GjstUofD6hxpkRWw3P2jXZ+ZqxzGLwI3tZVaN1A1gfl45kfjzCIyXorUyBA==}
@@ -675,8 +675,8 @@ packages:
   form-data-encoder@1.7.2:
     resolution: {integrity: sha512-qfqtYan3rxrnCk1VYaA4H+Ms9xdpPqvLZa6xmMgFvhO32x7/3J/ExcTd6qpxM0vH2GdMI+poehyBZvqfMTto8A==}
 
-  form-data@4.0.6:
-    resolution: {integrity: sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==}
+  form-data@4.0.7:
+    resolution: {integrity: sha512-ih1mhUKO67ZUiadFzRnVmvt++G5h/Cvz2+NBUrxB9ll8z89J3sTnvxRWFXPNttCUE0+XYUnWm8zrBx2xJ89J5g==}
     engines: {node: '>= 6'}
 
   formdata-node@4.4.1:
@@ -873,7 +873,7 @@ snapshots:
   '@cloudflare/workerd-windows-64@1.20261203.1':
     optional: true
 
-  '@cloudflare/workers-types@5.20261003.1': {}
+  '@cloudflare/workers-types@5.20261205.1': {}
 
   '@cloudflare/workers-utils@0.62.0':
     dependencies:
@@ -1103,7 +1103,7 @@ snapshots:
   '@types/node-fetch@2.6.13':
     dependencies:
       '@types/node': 18.19.130
-      form-data: 4.0.6
+      form-data: 4.0.7
 
   '@types/node@18.19.130':
     dependencies:
@@ -1214,7 +1214,7 @@ snapshots:
 
   form-data-encoder@1.7.2: {}
 
-  form-data@4.0.6:
+  form-data@4.0.7:
     dependencies:
       asynckit: 0.4.0
       combined-stream: 1.0.8
@@ -1370,7 +1370,7 @@ snapshots:
       '@cloudflare/workerd-linux-arm64': 1.20261203.1
       '@cloudflare/workerd-windows-64': 1.20261203.1
 
-  wrangler@4.171.1(@cloudflare/workers-types@5.20261003.1)(@types/node@18.19.130):
+  wrangler@4.171.1(@cloudflare/workers-types@5.20261205.1)(@types/node@18.19.130):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.5.1
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261203.1)
@@ -1386,7 +1386,7 @@ snapshots:
       unenv: 2.0.0-rc.24
       workerd: 1.20261203.1
     optionalDependencies:
-      '@cloudflare/workers-types': 5.20261003.1
+      '@cloudflare/workers-types': 5.20261205.1
       fsevents: 2.3.3
     transitivePeerDependencies:
       - '@types/node'
