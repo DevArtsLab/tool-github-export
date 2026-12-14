@@ -8,9 +8,8 @@
 > | JSON API                 | `data.devartslab.com/v1/repos`           |
 > | Private data             | same URLs + password `PRIVATE_API_TOKEN` |
 
-Export GitHub repository metadata from multiple owners (orgs + users) into versioned JSON artifacts that any project can consume over HTTP.
-
-This repo is the single source of truth for "which repos exist, what are they, and how should they be categorized" across DevArts Lab properties: the devartslab.com directory, portfolio components, the resume builder, and anything else that needs a project list.
+- Exports GitHub repository metadata from multiple owners (orgs + users) into versioned JSON artifacts that any project can consume over HTTP.
+- This repo is the single source of truth for "which repos exist, what are they, and how should they be categorized" across DevArts Lab properties: the devartslab.com directory, portfolio components, the resume builder, and anything else that needs a project list.
 
 ## How it works
 
@@ -24,7 +23,11 @@ GitHub Action (daily) writes the files; the data.devartslab.com Worker
 pulls them into R2 on a daily cron and serves a filtered JSON API on top.
 ```
 
-A scheduled GitHub Action runs the exporter daily (or on demand via `workflow_dispatch`), validates the output against the JSON schema, and publishes `data/repos.public.json` as an auto-merged PR. The Worker syncs R2 from the committed files on its own schedule; `POST /v1/admin/sync` remains available to force an immediate refresh. `repos.private.json` is pushed to a separate private repo (see [Private output](#private-output)).
+- A scheduled GitHub Action runs the exporter daily (or on demand via `workflow_dispatch`).
+- Output is validated against the JSON schema.
+- `data/repos.public.json` is published as an auto-merged PR.
+- The Worker syncs R2 from the committed files on its own schedule; `POST /v1/admin/sync` forces an immediate refresh.
+- `repos.private.json` is pushed to a separate private repo (see [Private output](#private-output)).
 
 ## Outputs
 
@@ -66,19 +69,22 @@ data = httpx.get(
 ).json()
 ```
 
-See `examples/consumer.html` for a working browser page (serve it with `uv run python -m http.server`).
+- `examples/consumer.html` is a working browser page (serve it with `uv run python -m http.server`).
 
 ## API: data.devartslab.com
 
-The `worker/` directory is a Cloudflare Worker serving both exports from R2 at `https://data.devartslab.com`. It syncs from GitHub on a daily cron; `POST /v1/admin/sync` forces an immediate refresh. `GET /v1` returns the live JSON index with endpoint docs.
+- `worker/` is a Cloudflare Worker serving both exports from R2 at `https://data.devartslab.com`.
+- It syncs from GitHub on a daily cron; `POST /v1/admin/sync` forces an immediate refresh.
+- `GET /v1` returns the live JSON index with endpoint docs.
 
 ```bash
 curl -s "https://data.devartslab.com/v1/repos?category=tool&sort=stars&order=desc"
 ```
 
-**Private dataset:** any `GET /v1/*` endpoint served with `Authorization: Bearer $PRIVATE_API_TOKEN` returns the private export instead (superset of the public one). On the private dataset, `visibility=private` is honored as an extra filter. Authed responses are never cached.
-
-**FTP-style browse:** `https://data.devartslab.com/browse/` renders a human-readable directory listing: `/browse/{public,private}/<owner>/<repo>/` with `../` navigation, columns for category/language/stars/last-push/size, and a field listing + `repo.json` link on each repo page. `/browse/private/` challenges with HTTP Basic auth (browsers show the classic login dialog; any username, password = `$PRIVATE_API_TOKEN`). Private browse responses are `no-store`.
+- **Private dataset:** any `GET /v1/*` endpoint served with `Authorization: Bearer $PRIVATE_API_TOKEN` returns the private export (superset of the public one).
+- On the private dataset, `visibility=private` is honored as an extra filter; authed responses are never cached.
+- **FTP-style browse:** `https://data.devartslab.com/browse/` renders a human-readable directory listing: `/browse/{public,private}/<owner>/<repo>/` with `../` navigation, columns for category/language/stars/last-push/size, and a field listing + `repo.json` link on each repo page.
+- `/browse/private/` challenges with HTTP Basic auth (any username, password = `$PRIVATE_API_TOKEN`); private browse responses are `no-store`.
 
 ### Worker ops
 
@@ -90,17 +96,18 @@ npx wrangler secret put GH_EXPORT_TOKEN     # fine-grained PAT, contents:read on
 npx wrangler secret put PRIVATE_API_TOKEN   # consumer bearer for private dataset
 ```
 
-Local dev: `npx wrangler dev` serves on `localhost:8787` with a simulated (empty) R2 — put both secrets in `worker/.dev.vars` (gitignored), then `curl -X POST localhost:8787/v1/admin/sync -H "Authorization: Bearer $PRIVATE_API_TOKEN"` once to pull the datasets. Edit `src/index.ts`, wrangler hot-reloads.
+- `npx wrangler dev` serves on `localhost:8787` with a simulated (empty) R2.
+- Put both secrets in `worker/.dev.vars` (gitignored), then `curl -X POST localhost:8787/v1/admin/sync -H "Authorization: Bearer $PRIVATE_API_TOKEN"` once to pull the datasets.
+- Edit `src/index.ts`; wrangler hot-reloads.
 
 ## The contract
 
-Top-level fields: `schema_version`, `generated_at`, `generator`, `sources`, `stats` (incl. `by_category`), `repositories[]`.
-
-Each repository carries: identity (`name`, `full_name`, `owner`, `owner_type`, `display_name`), links (`url`, `homepage`, `image_url`), classification (`category`, `tags`, `featured`, `visibility`), code (`primary_language`, `languages[]` with byte percentages, `license`, `default_branch`, `size_kb`), activity (`created_at`, `updated_at`, `pushed_at`, `latest_release`), stats (`stars`, `forks`, `watchers`, `open_issues`), and flags (`is_fork`, `is_archived`, `is_template`, `forked_from`).
-
-**`category` is the stable filter field.** It is derived from the repo name prefix via `categories` in `export.config.yaml` (`tool-` -> `tool`, `devarts-`/`devartslab-` -> `org-infra`, everything else -> `project`). Consumers should filter on `category`, not parse names. `tags` remains the freeform field (GitHub topics + override tags).
-
-**Versioning:** `schema_version` follows semver. Additive fields bump the minor version; renames/removals bump the major version and are announced in release notes.
+- Top-level fields: `schema_version`, `generated_at`, `generator`, `sources`, `stats` (incl. `by_category`), `repositories[]`.
+- Each repository carries: identity (`name`, `full_name`, `owner`, `owner_type`, `display_name`), links (`url`, `homepage`, `image_url`), classification (`category`, `tags`, `featured`, `visibility`), code (`primary_language`, `languages[]` with byte percentages, `license`, `default_branch`, `size_kb`), activity (`created_at`, `updated_at`, `pushed_at`, `latest_release`), stats (`stars`, `forks`, `watchers`, `open_issues`), and flags (`is_fork`, `is_archived`, `is_template`, `forked_from`).
+- **`category` is the stable filter field**, derived from the repo name prefix via `categories` in `export.config.yaml` (`tool-` -> `tool`, `devarts-`/`devartslab-` -> `org-infra`, everything else -> `project`).
+- Consumers filter on `category`, not on names.
+- `tags` is the freeform field (GitHub topics + override tags).
+- **Versioning:** `schema_version` follows semver; additive fields bump minor, renames/removals bump major and are announced in release notes.
 
 ## Configuration (`export.config.yaml`)
 
@@ -128,7 +135,7 @@ overrides:
 
 ## Running it
 
-Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
+- Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync
@@ -140,16 +147,16 @@ uv run pytest                               # tests
 uv run ruff check .                         # lint
 ```
 
-Token resolution order: `--token` flag -> `GH_EXPORT_TOKEN` / `GH_TOKEN` / `GITHUB_TOKEN` env -> `gh auth token` fallback. A source can set `token_env` to name an env var holding a dedicated token for that owner; this is how each source uses a fine-grained PAT scoped to its own resource owner.
+- Token resolution order: `--token` flag -> `GH_EXPORT_TOKEN` / `GH_TOKEN` / `GITHUB_TOKEN` env -> `gh auth token` fallback.
+- A source can set `token_env` to name an env var holding a dedicated token for that owner; this is how each source uses a fine-grained PAT scoped to its own resource owner.
 
 ## GitHub Action
 
-`.github/workflows/export.yml` runs daily + on demand:
-
-1. `github-export export` writes `data/repos.public.json` + `data/repos.private.json`
-2. both files are validated against `schemas/repos.schema.json`
-3. `repos.public.json` is published as a PR by the DevArtsLab PR Automation app and squash-merged automatically
-4. `repos.private.json` is pushed to the private data repo (if configured)
+- `.github/workflows/export.yml` runs daily + on demand:
+  - `github-export export` writes `data/repos.public.json` + `data/repos.private.json`.
+  - Both files are validated against `schemas/repos.schema.json`.
+  - `repos.public.json` is published as a PR by the DevArtsLab PR Automation app and squash-merged automatically.
+  - `repos.private.json` is pushed to the private data repo (if configured).
 
 ### Required secrets / variables
 
@@ -162,11 +169,13 @@ Token resolution order: `--token` flag -> `GH_EXPORT_TOKEN` / `GH_TOKEN` / `GITH
 | `LAB_AUTOMATION_PRIVATE_KEY` | secret | Private key for the app; mints per-run tokens for PR create/merge. |
 | `TRUSTED_APPROVERS` | variable | JSON array of logins whose approval triggers auto-merge. |
 
-PAT scopes are specced in Linear (DEV-237). The `GITHUB_TOKEN` provided by Actions cannot be used here: it is scoped to this repository and cannot list org/user repositories.
+- PAT scopes are specced in Linear (DEV-237).
+- The `GITHUB_TOKEN` provided by Actions cannot be used here: it is scoped to this repository and cannot list org/user repositories.
 
 ## Private output
 
-Private repos and repos marked `exclude: true` never reach `repos.public.json`. The private export is pushed to a separate **private** repo so it can be consumed by trusted consumers (e.g. the resume builder) via the GitHub API with a token, without exposing private repo names publicly.
+- Private repos and repos marked `exclude: true` never reach `repos.public.json`.
+- The private export is pushed to a separate **private** repo so trusted consumers (e.g. the resume builder) can read it via the GitHub API with a token, without exposing private repo names publicly.
 
 ## License
 
