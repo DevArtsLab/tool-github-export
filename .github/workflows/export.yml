@@ -61,7 +61,7 @@ jobs:
           git commit -m "chore(data): update repos.public.json"
           git push origin "$branch"
           gh pr create --title "chore(data): update repos.public.json" --body "Automated public export." --head "$branch"
-          gh pr merge --squash --delete-branch "$branch"
+          gh pr merge --auto --squash --delete-branch "$branch"
 
       - name: Publish private export
         if: vars.PRIVATE_DATA_REPO != ''
