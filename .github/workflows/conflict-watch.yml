@@ -28,7 +28,8 @@ jobs:
           gh label create merge-conflict -R "$REPO" --color d93f0b \
             --description "PR conflicts with the default branch" --force
 
-          gh pr list -R "$REPO" --state open --json number,mergeable,labels \
+          gh pr list -R "$REPO" --state open --base main --limit 200 \
+            --json number,mergeable,labels \
             --jq '.[] | [.number, .mergeable, ([.labels[].name] | join(","))] | @tsv' \
           | while IFS=$'\t' read -r number mergeable labels; do
               labeled=false
