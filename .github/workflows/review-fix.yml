@@ -18,21 +18,28 @@ jobs:
       github.event.review.state != 'approved'
     runs-on: ubuntu-latest
     steps:
-      - name: Start Devin fix session
+      - name: Queue fix instruction for local Devin
         env:
-          DEVIN_API_KEY: ${{ secrets.DEVIN_API_KEY }}
+          SESSION_VOICE_URL: ${{ vars.SESSION_VOICE_URL }}
+          SESSION_VOICE_TOKEN: ${{ secrets.SESSION_VOICE_TOKEN }}
           REPO: ${{ github.repository }}
           PR: ${{ github.event.pull_request.number }}
           BRANCH: ${{ github.event.pull_request.head.ref }}
           REVIEW_ID: ${{ github.event.review.id }}
         run: |
-          if [ -z "$DEVIN_API_KEY" ]; then
-            echo "::warning::DEVIN_API_KEY secret not set; review comments left for manual fix"
+          if [ -z "$SESSION_VOICE_URL" ] || [ -z "$SESSION_VOICE_TOKEN" ]; then
+            echo "::warning::SESSION_VOICE_URL var or SESSION_VOICE_TOKEN secret not set; review comments left for manual fix"
             exit 0
           fi
-          prompt="Resolve every unresolved review comment from devin-ai-integration on pull request #$PR in $REPO (review $REVIEW_ID). Check out head branch $BRANCH, apply the fixes, run the repo's checks, commit and push to $BRANCH. Do not open a new pull request."
-          jq -n --arg p "$prompt" '{prompt: $p, idempotent: true, tags: ["review-fix"]}' > /tmp/session.json
-          curl -fsS -X POST https://api.devin.ai/v1/sessions \
-            -H "Authorization: Bearer $DEVIN_API_KEY" \
+          instruction="Resolve every unresolved review comment from devin-ai-integration on pull request #$PR in $REPO (review $REVIEW_ID). Check out head branch $BRANCH, apply the fixes, run the repo's checks, commit and push to $BRANCH. Do not open a new pull request."
+          repo_name="${REPO##*/}"
+          item=$(jq -n --arg s "$repo_name" --arg i "$instruction" '{session: $s, instruction: $i}' \
+            | curl -fsS -X POST "$SESSION_VOICE_URL/api/instructions" \
+              -H "Authorization: Bearer $SESSION_VOICE_TOKEN" \
+              -H "Content-Type: application/json" \
+              --data @-)
+          item_id=$(echo "$item" | jq -r .id)
+          curl -fsS -X POST "$SESSION_VOICE_URL/api/outbox/$item_id/send" \
+            -H "Authorization: Bearer $SESSION_VOICE_TOKEN" \
             -H "Content-Type: application/json" \
-            --data @/tmp/session.json | jq '{session_id, url}'
+            -d '{}' | jq '{id, status}'
