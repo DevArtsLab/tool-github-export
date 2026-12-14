@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   merge:
-    if: github.event.review.state == 'approved'
+    if: github.event.review.state == 'approved' && contains(fromJSON('["AmirhosseinOlyaei","devin-review[bot]","devin-ai-integration[bot]"]'), github.event.review.user.login)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/create-github-app-token@v2
