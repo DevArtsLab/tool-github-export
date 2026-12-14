@@ -1,0 +1,42 @@
+name: auto-pr
+
+on:
+  push:
+    branches-ignore:
+      - main
+      - "export-data/**"
+      - "renovate/**"
+      - "dependabot/**"
+      - "factory/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: auto-pr-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  open-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/create-github-app-token@v2
+        id: app-token
+        with:
+          app-id: ${{ vars.LAB_AUTOMATION_APP_ID }}
+          private-key: ${{ secrets.LAB_AUTOMATION_PRIVATE_KEY }}
+
+      - name: Open or reuse PR
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+          BASE: ${{ github.event.repository.default_branch }}
+          TITLE: ${{ github.event.head_commit.message }}
+        run: |
+          existing=$(gh pr list -R "$REPO" --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            echo "PR #$existing already open for $BRANCH"
+            exit 0
+          fi
+          gh pr create -R "$REPO" --base "$BASE" --head "$BRANCH" --title "${TITLE%%$'\n'*}" --body "Opened automatically for branch $BRANCH. Merges after approval."
