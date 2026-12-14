@@ -1,0 +1,38 @@
+name: review-fix
+
+on:
+  pull_request_review:
+    types: [submitted]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: review-fix-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    if: >-
+      github.event.review.user.login == 'devin-ai-integration[bot]' &&
+      github.event.review.state != 'approved'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start Devin fix session
+        env:
+          DEVIN_API_KEY: ${{ secrets.DEVIN_API_KEY }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+          REVIEW_ID: ${{ github.event.review.id }}
+        run: |
+          if [ -z "$DEVIN_API_KEY" ]; then
+            echo "::warning::DEVIN_API_KEY secret not set; review comments left for manual fix"
+            exit 0
+          fi
+          prompt="Resolve every unresolved review comment from devin-ai-integration on pull request #$PR in $REPO (review $REVIEW_ID). Check out head branch $BRANCH, apply the fixes, run the repo's checks, commit and push to $BRANCH. Do not open a new pull request."
+          jq -n --arg p "$prompt" '{prompt: $p, idempotent: true, tags: ["review-fix"]}' > /tmp/session.json
+          curl -fsS -X POST https://api.devin.ai/v1/sessions \
+            -H "Authorization: Bearer $DEVIN_API_KEY" \
+            -H "Content-Type: application/json" \
+            --data @/tmp/session.json | jq '{session_id, url}'
