@@ -21,5 +21,6 @@ jobs:
       - name: Merge approved PR
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          REPO: ${{ github.repository }}
           PR: ${{ github.event.pull_request.number }}
-        run: gh pr merge "$PR" --squash --delete-branch
+        run: gh pr merge -R "$REPO" "$PR" --squash --delete-branch
