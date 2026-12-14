@@ -38,9 +38,15 @@ jobs:
           uv run github-export validate data/repos.public.json
           uv run github-export validate data/repos.private.json
 
+      - uses: actions/create-github-app-token@v2
+        id: app-token
+        with:
+          app-id: ${{ vars.LAB_AUTOMATION_APP_ID }}
+          private-key: ${{ secrets.LAB_AUTOMATION_PRIVATE_KEY }}
+
       - name: Commit public export
         env:
-          GH_TOKEN: ${{ secrets.GH_EXPORT_TOKEN }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
           set -e
           git config user.name "github-actions[bot]"
