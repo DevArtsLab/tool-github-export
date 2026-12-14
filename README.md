@@ -167,8 +167,20 @@ Token resolution order: `--token` flag -> `GH_EXPORT_TOKEN` / `GH_TOKEN` / `GITH
 
 1. `github-export export` writes `data/repos.public.json` + `data/repos.private.json`
 2. both files are validated against `schemas/repos.schema.json`
-3. `repos.public.json` is committed back to `main`
+3. `repos.public.json` is published as a PR by the DevArtsLab PR Automation app and squash-merged automatically
 4. `repos.private.json` is pushed to the private data repo (if configured)
+
+### PR automation
+
+Ordered chain for every change to this repo:
+
+1. `auto-pr.yml`: a feature-branch push opens a PR.
+2. `ci.yml`: the required `test` check runs on every PR.
+3. `auto-merge-on-approve.yml`: an approval from a `TRUSTED_APPROVERS` login squash-merges the PR and deletes the branch.
+4. `export.yml` data PRs skip the approval gate: the app is a ruleset bypass actor, so data merges stay fully automatic.
+5. Local side: `git sync` switches to the default branch and pulls; `git sweep` asks before deleting each stale branch.
+
+Ruleset `default-branch-protection`: PR required, 1 approval, `test` check required. Bypass actors (pull_request scope only): the automation app and the repo owner.
 
 ### Required secrets / variables
 
@@ -177,6 +189,9 @@ Token resolution order: `--token` flag -> `GH_EXPORT_TOKEN` / `GH_TOKEN` / `GITH
 | `GH_EXPORT_TOKEN`      | secret   | Fine-grained PAT, resource owner `DevArtsLab`, all repositories, Contents: read & write + Issues: read (read for the export, write to push `repos.private.json`). |
 | `GH_EXPORT_USER_TOKEN` | secret   | Fine-grained PAT, resource owner `AmirhosseinOlyaei`, all repositories, Contents: read-only + Issues: read. Feeds the `token_env` source in `export.config.yaml`. |
 | `PRIVATE_DATA_REPO`    | variable | e.g. `DevArtsLab/tool-github-export-data`. If unset, the private file is generated and validated but not published.                                               |
+| `LAB_AUTOMATION_APP_ID` | variable | App ID of the `devartslab-pr-automation` GitHub App. |
+| `LAB_AUTOMATION_PRIVATE_KEY` | secret | Private key for the app; mints per-run tokens for PR create/merge. |
+| `TRUSTED_APPROVERS` | variable | JSON array of logins whose approval triggers auto-merge. |
 
 Fine-grained PATs are scoped to a single resource owner, which is why the user source needs its own token. The `GITHUB_TOKEN` provided by Actions cannot be used here: it is scoped to this repository and cannot list org/user repositories.
 
