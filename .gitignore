@@ -28,3 +28,4 @@ data/repos.private.json
 node_modules/
 .wrangler/
 worker/.dev.vars
+.playwright-mcp/
