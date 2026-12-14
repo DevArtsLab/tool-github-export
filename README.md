@@ -170,18 +170,6 @@ Token resolution order: `--token` flag -> `GH_EXPORT_TOKEN` / `GH_TOKEN` / `GITH
 3. `repos.public.json` is published as a PR by the DevArtsLab PR Automation app and squash-merged automatically
 4. `repos.private.json` is pushed to the private data repo (if configured)
 
-### PR automation
-
-Ordered chain for every change to this repo:
-
-1. `auto-pr.yml`: a feature-branch push opens a PR.
-2. `ci.yml`: the required `test` check runs on every PR.
-3. `auto-merge-on-approve.yml`: an approval from a `TRUSTED_APPROVERS` login squash-merges the PR and deletes the branch.
-4. `export.yml` data PRs skip the approval gate: the app is a ruleset bypass actor, so data merges stay fully automatic.
-5. Local side: `git sync` switches to the default branch and pulls; `git sweep` asks before deleting each stale branch.
-
-Ruleset `default-branch-protection`: PR required, 1 approval, `test` check required. Bypass actors (pull_request scope only): the automation app and the repo owner.
-
 ### Required secrets / variables
 
 | Name                   | Kind     | Value                                                                                                                                                             |
