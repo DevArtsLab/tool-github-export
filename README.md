@@ -24,7 +24,7 @@ GitHub Action (daily) writes the files; the data.devartslab.com Worker
 pulls them into R2 on a daily cron and serves a filtered JSON API on top.
 ```
 
-A scheduled GitHub Action runs the exporter daily at 06:13 UTC (or on demand via `workflow_dispatch`), validates the output against the JSON schema, and commits `data/repos.public.json` back to this repo. The Worker syncs R2 from the committed files daily at 07:00 UTC; `POST /v1/admin/sync` remains available to force an immediate refresh. `repos.private.json` is pushed to a separate private repo (see [Private output](#private-output)).
+A scheduled GitHub Action runs the exporter daily (or on demand via `workflow_dispatch`), validates the output against the JSON schema, and publishes `data/repos.public.json` as an auto-merged PR. The Worker syncs R2 from the committed files on its own schedule; `POST /v1/admin/sync` remains available to force an immediate refresh. `repos.private.json` is pushed to a separate private repo (see [Private output](#private-output)).
 
 ## Outputs
 
@@ -70,27 +70,10 @@ See `examples/consumer.html` for a working browser page (serve it with `uv run p
 
 ## API: data.devartslab.com
 
-The `worker/` directory is a Cloudflare Worker serving both exports from R2 at `https://data.devartslab.com`. It syncs from GitHub once a day (cron, 07:00 UTC, after the export workflow commits) since Bot Fight Mode challenges non-browser clients from CI. `POST /v1/admin/sync` accepts manual calls to force a refresh.
-
-| Endpoint                       | Description                  |
-| ------------------------------ | ---------------------------- |
-| `GET /`                        | FTP-style browse root        |
-| `GET /v1`                      | JSON index + endpoint docs   |
-| `GET /health`                  | liveness + R2 dataset status |
-| `GET /v1/repos`                | filtered list (params below) |
-| `GET /v1/repos/{owner}/{name}` | single repository            |
-| `GET /v1/stats`                | export stats block           |
-| `GET /v1/categories`           | repo count per category      |
-| `GET /v1/tags`                 | repo count per tag           |
-| `GET /v1/languages`            | repo count per language      |
-| `GET /v1/export.json`          | the whole export document    |
-| `GET /browse`                  | FTP-style directory index    |
-
-`/v1/repos` query params: `category`, `owner`, `tag`, `lang`, `featured`, `q` (free text), `sort` (pushed_at/stars/forks/name/created_at/updated_at/size_kb/open_issues), `order` (asc/desc), `limit`, `offset`.
+The `worker/` directory is a Cloudflare Worker serving both exports from R2 at `https://data.devartslab.com`. It syncs from GitHub on a daily cron; `POST /v1/admin/sync` forces an immediate refresh. `GET /v1` returns the live JSON index with endpoint docs.
 
 ```bash
 curl -s "https://data.devartslab.com/v1/repos?category=tool&sort=stars&order=desc"
-curl -s "https://data.devartslab.com/v1/repos/DevArtsLab/tool-github-export"
 ```
 
 **Private dataset:** any `GET /v1/*` endpoint served with `Authorization: Bearer $PRIVATE_API_TOKEN` returns the private export instead (superset of the public one). On the private dataset, `visibility=private` is honored as an extra filter. Authed responses are never cached.
@@ -108,8 +91,6 @@ npx wrangler secret put PRIVATE_API_TOKEN   # consumer bearer for private datase
 ```
 
 Local dev: `npx wrangler dev` serves on `localhost:8787` with a simulated (empty) R2 — put both secrets in `worker/.dev.vars` (gitignored), then `curl -X POST localhost:8787/v1/admin/sync -H "Authorization: Bearer $PRIVATE_API_TOKEN"` once to pull the datasets. Edit `src/index.ts`, wrangler hot-reloads.
-
-CI deploys are intentionally not wired yet (needs a scoped Cloudflare API token; the wrangler OAuth token expires and should not be stored in repo secrets).
 
 ## The contract
 
@@ -174,24 +155,18 @@ Token resolution order: `--token` flag -> `GH_EXPORT_TOKEN` / `GH_TOKEN` / `GITH
 
 | Name                   | Kind     | Value                                                                                                                                                             |
 | ---------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `GH_EXPORT_TOKEN`      | secret   | Fine-grained PAT, resource owner `DevArtsLab`, all repositories, Contents: read & write + Issues: read (read for the export, write to push `repos.private.json`). |
-| `GH_EXPORT_USER_TOKEN` | secret   | Fine-grained PAT, resource owner `AmirhosseinOlyaei`, all repositories, Contents: read-only + Issues: read. Feeds the `token_env` source in `export.config.yaml`. |
-| `PRIVATE_DATA_REPO`    | variable | e.g. `DevArtsLab/tool-github-export-data`. If unset, the private file is generated and validated but not published.                                               |
+| `GH_EXPORT_TOKEN`      | secret   | Fine-grained PAT, resource owner `DevArtsLab`; the export read + private-repo push token. |
+| `GH_EXPORT_USER_TOKEN` | secret   | Fine-grained PAT, resource owner `AmirhosseinOlyaei`; feeds the `token_env` source in `export.config.yaml`. |
+| `PRIVATE_DATA_REPO`    | variable | e.g. `DevArtsLab/tool-github-export-data`. If unset, the private file is generated and validated but not published. |
 | `LAB_AUTOMATION_APP_ID` | variable | App ID of the `devartslab-pr-automation` GitHub App. |
 | `LAB_AUTOMATION_PRIVATE_KEY` | secret | Private key for the app; mints per-run tokens for PR create/merge. |
 | `TRUSTED_APPROVERS` | variable | JSON array of logins whose approval triggers auto-merge. |
 
-Fine-grained PATs are scoped to a single resource owner, which is why the user source needs its own token. The `GITHUB_TOKEN` provided by Actions cannot be used here: it is scoped to this repository and cannot list org/user repositories.
+PAT scopes are specced in Linear (DEV-237). The `GITHUB_TOKEN` provided by Actions cannot be used here: it is scoped to this repository and cannot list org/user repositories.
 
 ## Private output
 
 Private repos and repos marked `exclude: true` never reach `repos.public.json`. The private export is pushed to a separate **private** repo so it can be consumed by trusted consumers (e.g. the resume builder) via the GitHub API with a token, without exposing private repo names publicly.
-
-## Roadmap
-
-- Optional AI enrichment block (`ai` field per repo: summary, tech stack, highlights) via a model API in the Action
-- CI deploy for `worker/` on merge (needs a scoped Cloudflare API token)
-- `repos.featured.json` convenience view
 
 ## License
 
