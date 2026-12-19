@@ -2,8 +2,10 @@ name: conflict-watch
 
 on:
   push:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -11,6 +13,7 @@ permissions:
 
 jobs:
   watch:
+    if: github.event_name != 'push' || github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     steps:
       - uses: actions/create-github-app-token@v2
