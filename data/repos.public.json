@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T17:15:24.841783Z",
+  "generated_at": "2026-12-23T13:49:19.093981Z",
   "generator": {
     "name": "tool-github-export",
     "version": "0.1.0"
@@ -16,16 +16,347 @@
     }
   ],
   "stats": {
-    "total": 139,
-    "public": 139,
+    "total": 142,
+    "public": 142,
     "private": 0,
     "by_category": {
-      "tool": 7,
-      "project": 126,
+      "project": 127,
+      "tool": 9,
       "org-infra": 6
     }
   },
   "repositories": [
+    {
+      "name": "vault-cli",
+      "full_name": "DevArtsLab/vault-cli",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Vault Cli",
+      "description": "Secure file encryption CLI tool",
+      "url": "https://github.com/DevArtsLab/vault-cli",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [
+        "cli",
+        "cryptography",
+        "encryption",
+        "file-encryption",
+        "python",
+        "security",
+        "typer"
+      ],
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 4919,
+          "percentage": 100.0
+        }
+      ],
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 172,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-09-27T17:19:58Z",
+      "updated_at": "2026-11-09T07:08:15Z",
+      "pushed_at": "2026-12-23T13:04:15Z",
+      "image_url": "https://opengraph.githubassets.com/495eb8485cfb847ede0007acfb827680df7eacc93b8b929783e285aea2a63b64/DevArtsLab/vault-cli"
+    },
+    {
+      "name": "tool-review-watch",
+      "full_name": "DevArtsLab/tool-review-watch",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Tool Review Watch",
+      "url": "https://github.com/DevArtsLab/tool-review-watch",
+      "visibility": "public",
+      "category": "tool",
+      "featured": false,
+      "tags": [],
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 108272,
+          "percentage": 99.44
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 419,
+          "percentage": 0.38
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "bytes": 186,
+          "percentage": 0.17
+        }
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 73,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-12-14T12:57:31Z",
+      "updated_at": "2026-12-14T13:58:15Z",
+      "pushed_at": "2026-12-23T12:39:19Z",
+      "image_url": "https://opengraph.githubassets.com/40beec64b85cf3cf40ec704336762c125576fd6bb7763d48a78cb8d69287bacf/DevArtsLab/tool-review-watch"
+    },
+    {
+      "name": "agent-skills",
+      "full_name": "DevArtsLab/agent-skills",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Agent Skills",
+      "description": "DevArts Lab agent skill library - SKILL.md skills for AI coding assistants",
+      "url": "https://github.com/DevArtsLab/agent-skills",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "devin"
+      ],
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 63946,
+          "percentage": 77.19
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 18899,
+          "percentage": 22.81
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 266,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-10-27T06:33:40Z",
+      "updated_at": "2026-11-26T02:35:43Z",
+      "pushed_at": "2026-12-23T12:30:44Z",
+      "image_url": "https://opengraph.githubassets.com/aa139c3f51fccd7fda709003c46ed52e122496f33309bb8ee94e3b2df62077bc/DevArtsLab/agent-skills"
+    },
+    {
+      "name": "project-blueprint",
+      "full_name": "DevArtsLab/project-blueprint",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Project Blueprint",
+      "description": "Project boilerplate for new DevArts Lab repos - .agents/ config, agent conventions, env resolution via workspace store",
+      "url": "https://github.com/DevArtsLab/project-blueprint",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [
+        "boilerplate",
+        "copier",
+        "project-template"
+      ],
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 25462,
+          "percentage": 61.63
+        },
+        {
+          "name": "Jinja",
+          "color": "#a52a22",
+          "bytes": 9466,
+          "percentage": 22.91
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 4682,
+          "percentage": 11.33
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 1459,
+          "percentage": 3.53
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 152,
+          "percentage": 0.37
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 94,
+          "percentage": 0.23
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 73,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-10-30T07:22:29Z",
+      "updated_at": "2026-12-06T11:22:23Z",
+      "pushed_at": "2026-12-23T09:29:28Z",
+      "image_url": "https://opengraph.githubassets.com/4fad1cbd084392d4ff8d3acf7f84b4f29533885f3b6e8d1bbcbccdbace25a054/DevArtsLab/project-blueprint"
+    },
+    {
+      "name": "tool-browser-ctl",
+      "full_name": "DevArtsLab/tool-browser-ctl",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Tool Browser Ctl",
+      "url": "https://github.com/DevArtsLab/tool-browser-ctl",
+      "visibility": "public",
+      "category": "tool",
+      "featured": false,
+      "tags": [],
+      "primary_language": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 5718,
+          "percentage": 62.72
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 1728,
+          "percentage": 18.95
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 1397,
+          "percentage": 15.32
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "bytes": 274,
+          "percentage": 3.01
+        }
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 25,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "master",
+      "created_at": "2026-12-19T18:06:16Z",
+      "updated_at": "2026-12-23T06:35:12Z",
+      "pushed_at": "2026-12-23T06:41:01Z",
+      "image_url": "https://opengraph.githubassets.com/b4be377320f6264a5d5dd5633043971a1d612c3161441e983acaed80ee08a87c/DevArtsLab/tool-browser-ctl"
+    },
+    {
+      "name": "devarts-mail",
+      "full_name": "DevArtsLab/devarts-mail",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Devarts Mail",
+      "description": "Self-hosted email + calendar entirely on Cloudflare - Workers, Email Routing, D1, send_email. No Google or third-party mail service.",
+      "url": "https://github.com/DevArtsLab/devarts-mail",
+      "visibility": "public",
+      "category": "org-infra",
+      "featured": false,
+      "tags": [
+        "calendar",
+        "cloudflare-workers",
+        "d1",
+        "email",
+        "self-hosted"
+      ],
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 111991,
+          "percentage": 65.81
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 30878,
+          "percentage": 18.14
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 18647,
+          "percentage": 10.96
+        },
+        {
+          "name": "HTML",
+          "color": "#e34c26",
+          "bytes": 6237,
+          "percentage": 3.66
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 2377,
+          "percentage": 1.4
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "bytes": 53,
+          "percentage": 0.03
+        }
+      ],
+      "license": "Apache-2.0",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 359,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "feat/attio-sync",
+      "created_at": "2026-10-01T01:41:59Z",
+      "updated_at": "2026-11-09T12:09:59Z",
+      "pushed_at": "2026-12-23T05:59:42Z",
+      "image_url": "https://opengraph.githubassets.com/3d7fdce6245cc19207de8011ea6e06d00ff49e3d8de64e63899193f3f1e41450/DevArtsLab/devarts-mail"
+    },
     {
       "name": "tool-github-export",
       "full_name": "DevArtsLab/tool-github-export",
@@ -72,15 +403,87 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 365,
+      "size_kb": 398,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-10-03T23:50:19Z",
       "updated_at": "2026-11-12T01:35:33Z",
-      "pushed_at": "2026-12-16T02:21:49Z",
+      "pushed_at": "2026-12-22T14:01:07Z",
       "image_url": "https://opengraph.githubassets.com/2bce02e13e85ad4890f1bf7edf14cfdd148d0e3f741fbfdd5452c3c021f17de8/DevArtsLab/tool-github-export"
+    },
+    {
+      "name": "session-voice",
+      "full_name": "DevArtsLab/session-voice",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Session Voice",
+      "description": "Conversational AI for long coding sessions plus realtime transcription.",
+      "url": "https://github.com/DevArtsLab/session-voice",
+      "homepage": "https://voice.devartslab.com",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [
+        "conversational-ai",
+        "elevenlabs",
+        "fastapi",
+        "voice"
+      ],
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 187021,
+          "percentage": 53.53
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 132630,
+          "percentage": 37.96
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 13592,
+          "percentage": 3.89
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 10423,
+          "percentage": 2.98
+        },
+        {
+          "name": "CSS",
+          "color": "#663399",
+          "bytes": 4682,
+          "percentage": 1.34
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "bytes": 1044,
+          "percentage": 0.3
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 3506,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-12-04T09:28:44Z",
+      "updated_at": "2026-12-18T05:47:37Z",
+      "pushed_at": "2026-12-22T07:41:40Z",
+      "image_url": "https://opengraph.githubassets.com/d010fac939ea41291cd288014021fab2604507a0745d9355075e11e4d754c05d/DevArtsLab/session-voice"
     },
     {
       "name": "voice-quote-proxy",
@@ -112,14 +515,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 55,
+      "size_kb": 61,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-10-01T06:07:54Z",
       "updated_at": "2026-10-16T00:37:33Z",
-      "pushed_at": "2026-12-15T00:06:44Z",
+      "pushed_at": "2026-12-21T14:02:37Z",
       "image_url": "https://opengraph.githubassets.com/84fabadb618946dad082212b13cbd83f9249e90eb3ef24a7a62f06fdf3b34f2b/DevArtsLab/voice-quote-proxy"
     },
     {
@@ -192,14 +595,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 16211,
+      "size_kb": 16238,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-06-01T03:34:24Z",
       "updated_at": "2026-11-09T10:16:36Z",
-      "pushed_at": "2026-12-15T00:06:19Z",
+      "pushed_at": "2026-12-21T14:02:16Z",
       "image_url": "https://opengraph.githubassets.com/2f55fba38f5609be100a23429ea8b77f349c42758a395aa60e61f9e2a06816ff/DevArtsLab/voice-quote"
     },
     {
@@ -280,7 +683,7 @@
       "default_branch": "main",
       "created_at": "2026-05-08T03:59:07Z",
       "updated_at": "2026-10-29T20:05:45Z",
-      "pushed_at": "2026-12-15T00:05:16Z",
+      "pushed_at": "2026-12-21T14:00:58Z",
       "image_url": "https://opengraph.githubassets.com/4b7bc2b371bc5663f02ef9f28d9d9e6d14016704bcb3f8de28d7f464cf2df9ab/DevArtsLab/virtual-screener-ai-drug-discovery"
     },
     {
@@ -328,7 +731,7 @@
       "default_branch": "main",
       "created_at": "2026-10-27T02:43:40Z",
       "updated_at": "2026-11-07T00:58:28Z",
-      "pushed_at": "2026-12-15T00:04:01Z",
+      "pushed_at": "2026-12-21T13:59:31Z",
       "image_url": "https://opengraph.githubassets.com/d9a61b69b56cedb29d9fd2c2621aba60d5f752f211b0391045374d0d339a30d2/DevArtsLab/tool-pnpm-fleet"
     },
     {
@@ -370,87 +773,74 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 240,
+      "size_kb": 241,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-09-01T05:09:39Z",
       "updated_at": "2026-10-07T23:13:33Z",
-      "pushed_at": "2026-12-15T00:03:35Z",
+      "pushed_at": "2026-12-21T13:58:54Z",
       "image_url": "https://opengraph.githubassets.com/f669120baf62ab71efce073705e4b7dd5c79de3a27225e7487dab3167085ecf4/DevArtsLab/tool-airtable-export"
     },
     {
-      "name": "session-voice",
-      "full_name": "DevArtsLab/session-voice",
+      "name": "tool-ai-costs",
+      "full_name": "DevArtsLab/tool-ai-costs",
       "owner": "DevArtsLab",
       "owner_type": "Organization",
-      "display_name": "Session Voice",
-      "description": "Voice companion for long sessions: ElevenLabs Conversational AI spoken breakdowns plus realtime Scribe transcription.",
-      "url": "https://github.com/DevArtsLab/session-voice",
-      "homepage": "https://voice.devartslab.com",
+      "display_name": "Tool Ai Costs",
+      "url": "https://github.com/DevArtsLab/tool-ai-costs",
       "visibility": "public",
-      "category": "project",
+      "category": "tool",
       "featured": false,
-      "tags": [
-        "conversational-ai",
-        "elevenlabs",
-        "fastapi",
-        "voice"
-      ],
-      "primary_language": "TypeScript",
+      "tags": [],
+      "primary_language": "Python",
       "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 104285,
-          "percentage": 58.97
-        },
         {
           "name": "Python",
           "color": "#3572A5",
-          "bytes": 46840,
-          "percentage": 26.49
+          "bytes": 29154,
+          "percentage": 51.41
         },
         {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 13153,
-          "percentage": 7.44
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 26956,
+          "percentage": 47.53
         },
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 7645,
-          "percentage": 4.32
+          "bytes": 412,
+          "percentage": 0.73
         },
         {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 4682,
-          "percentage": 2.65
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 138,
+          "percentage": 0.24
         },
         {
           "name": "Makefile",
           "color": "#427819",
-          "bytes": 245,
-          "percentage": 0.14
+          "bytes": 53,
+          "percentage": 0.09
         }
       ],
       "license": "MIT",
-      "stars": 1,
+      "stars": 0,
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 2510,
+      "size_kb": 41,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-12-04T09:28:44Z",
-      "updated_at": "2026-12-06T22:56:55Z",
-      "pushed_at": "2026-12-15T00:03:15Z",
-      "image_url": "https://opengraph.githubassets.com/bc44b9c15ea82a74e083fa1c92a0a4f7d654ba3e2fe0e018508122fd5a8d3912/DevArtsLab/session-voice"
+      "default_branch": "master",
+      "created_at": "2026-12-20T09:35:16Z",
+      "updated_at": "2026-12-20T09:35:25Z",
+      "pushed_at": "2026-12-21T13:58:10Z",
+      "image_url": "https://opengraph.githubassets.com/bae074a871d584fcb0ecf26d5d86867589f90c3893392ab26cac7ae6d63b48a7/DevArtsLab/tool-ai-costs"
     },
     {
       "name": "platforms",
@@ -477,33 +867,39 @@
           "name": "TypeScript",
           "color": "#3178c6",
           "bytes": 36274,
-          "percentage": 85.35
+          "percentage": 85.27
         },
         {
           "name": "CSS",
           "color": "#663399",
           "bytes": 6145,
-          "percentage": 14.46
+          "percentage": 14.45
         },
         {
           "name": "JavaScript",
           "color": "#f1e05a",
           "bytes": 81,
           "percentage": 0.19
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "bytes": 38,
+          "percentage": 0.09
         }
       ],
       "stars": 1,
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 7240,
+      "size_kb": 7281,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-11-08T02:45:18Z",
       "updated_at": "2026-11-12T02:42:55Z",
-      "pushed_at": "2026-12-15T00:02:29Z",
+      "pushed_at": "2026-12-21T13:56:14Z",
       "image_url": "https://opengraph.githubassets.com/aed9e9f8a6b75d95cfc38aaab075ec7fc4d895b3ccf7cd1dc44143fec6697297/DevArtsLab/platforms"
     },
     {
@@ -563,14 +959,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 389,
+      "size_kb": 391,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-01-27T06:29:43Z",
       "updated_at": "2026-10-07T23:15:53Z",
-      "pushed_at": "2026-12-15T00:01:47Z",
+      "pushed_at": "2026-12-21T13:55:44Z",
       "image_url": "https://opengraph.githubassets.com/8bd7e3eca55ebfe7c1f549463126db0b61b5cdddad2c6aaf03a059f3c461ceda/DevArtsLab/health-pulse"
     },
     {
@@ -635,7 +1031,7 @@
       "default_branch": "main",
       "created_at": "2026-04-09T06:31:16Z",
       "updated_at": "2026-10-07T23:14:26Z",
-      "pushed_at": "2026-12-15T00:01:21Z",
+      "pushed_at": "2026-12-21T13:55:05Z",
       "image_url": "https://opengraph.githubassets.com/ac7500f0b51ef2067b1a90f7125217e899149661c61f924bd2de87e48fe9331d/DevArtsLab/guaranteed-income-program"
     },
     {
@@ -677,14 +1073,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 1477,
+      "size_kb": 1488,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-11-09T01:39:36Z",
       "updated_at": "2026-11-12T02:45:05Z",
-      "pushed_at": "2026-12-15T00:00:54Z",
+      "pushed_at": "2026-12-21T13:54:35Z",
       "image_url": "https://opengraph.githubassets.com/1069ffecf0d61ad2bfe93b17151cd35dcb174fc6682f9e84c6ffaa2e1f1828f9/DevArtsLab/factory"
     },
     {
@@ -729,14 +1125,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 1224,
+      "size_kb": 1225,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-05-08T20:29:16Z",
       "updated_at": "2026-10-07T23:15:46Z",
-      "pushed_at": "2026-12-15T00:00:35Z",
+      "pushed_at": "2026-12-21T13:54:07Z",
       "image_url": "https://opengraph.githubassets.com/bca5d9c349c6af922ec56d96dab95fe74c80c55299387756d457b6414ddd590d/DevArtsLab/drug-admet-predictor"
     },
     {
@@ -809,14 +1205,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 768,
+      "size_kb": 772,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-01-07T15:12:37Z",
       "updated_at": "2026-10-11T00:27:55Z",
-      "pushed_at": "2026-12-15T00:00:14Z",
+      "pushed_at": "2026-12-21T13:53:35Z",
       "image_url": "https://opengraph.githubassets.com/b7db998cb786be2e1c9c8d05ec79e90e7276e7cf40df8e183466b022cb286a45/DevArtsLab/documind"
     },
     {
@@ -870,14 +1266,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 177,
+      "size_kb": 207,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "master",
       "created_at": "2026-11-11T23:45:39Z",
       "updated_at": "2026-11-12T02:42:29Z",
-      "pushed_at": "2026-12-14T23:59:46Z",
+      "pushed_at": "2026-12-21T13:52:54Z",
       "image_url": "https://opengraph.githubassets.com/60f273c40163974ec88540471d37f5a66be70617c7bdd1072e18891150d8e4a1/DevArtsLab/doc-view"
     },
     {
@@ -910,14 +1306,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 116,
+      "size_kb": 145,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-10-01T02:08:10Z",
       "updated_at": "2026-11-09T11:21:11Z",
-      "pushed_at": "2026-12-14T23:59:03Z",
+      "pushed_at": "2026-12-21T13:52:37Z",
       "image_url": "https://opengraph.githubassets.com/9ab8a2c00f1f295a2c126aff3e5886793f22450ce7cdff1f5118bca3f28edd30/DevArtsLab/devartslab-site"
     },
     {
@@ -969,87 +1365,15 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 1144,
+      "size_kb": 1094,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
       "created_at": "2026-12-06T10:43:54Z",
       "updated_at": "2026-12-06T22:57:42Z",
-      "pushed_at": "2026-12-14T23:58:30Z",
+      "pushed_at": "2026-12-21T13:51:51Z",
       "image_url": "https://opengraph.githubassets.com/842f520669ade95fafbddd6430374f3519020c84d383b90682dd1d7ed38f094e/DevArtsLab/devartslab-admin"
-    },
-    {
-      "name": "devarts-mail",
-      "full_name": "DevArtsLab/devarts-mail",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Devarts Mail",
-      "description": "Self-hosted email + calendar entirely on Cloudflare - Workers, Email Routing, D1, send_email. No Google or third-party mail service.",
-      "url": "https://github.com/DevArtsLab/devarts-mail",
-      "visibility": "public",
-      "category": "org-infra",
-      "featured": false,
-      "tags": [
-        "calendar",
-        "cloudflare-workers",
-        "d1",
-        "email",
-        "self-hosted"
-      ],
-      "primary_language": "TypeScript",
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 111991,
-          "percentage": 65.81
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 30878,
-          "percentage": 18.14
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 18647,
-          "percentage": 10.96
-        },
-        {
-          "name": "HTML",
-          "color": "#e34c26",
-          "bytes": 6237,
-          "percentage": 3.66
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 2377,
-          "percentage": 1.4
-        },
-        {
-          "name": "Makefile",
-          "color": "#427819",
-          "bytes": 53,
-          "percentage": 0.03
-        }
-      ],
-      "license": "Apache-2.0",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 509,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "feat/attio-sync",
-      "created_at": "2026-10-01T01:41:59Z",
-      "updated_at": "2026-11-09T12:09:59Z",
-      "pushed_at": "2026-12-14T23:58:08Z",
-      "image_url": "https://opengraph.githubassets.com/3d7fdce6245cc19207de8011ea6e06d00ff49e3d8de64e63899193f3f1e41450/DevArtsLab/devarts-mail"
     },
     {
       "name": "city-scrapers-meetings-viewer",
@@ -1078,46 +1402,52 @@
         {
           "name": "HTML",
           "color": "#e34c26",
-          "bytes": 271691,
-          "percentage": 60.83
+          "bytes": 294840,
+          "percentage": 44.8
         },
         {
           "name": "TypeScript",
           "color": "#3178c6",
-          "bytes": 138230,
-          "percentage": 30.95
+          "bytes": 253056,
+          "percentage": 38.45
         },
         {
           "name": "MDX",
           "color": "#fcb32c",
-          "bytes": 35549,
-          "percentage": 7.96
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 630,
-          "percentage": 0.14
+          "bytes": 106476,
+          "percentage": 16.18
         },
         {
           "name": "CSS",
           "color": "#663399",
-          "bytes": 521,
+          "bytes": 2205,
+          "percentage": 0.34
+        },
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 776,
           "percentage": 0.12
+        },
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 725,
+          "percentage": 0.11
         }
       ],
       "stars": 1,
       "forks": 0,
       "watchers": 0,
       "open_issues": 1,
-      "size_kb": 1551,
+      "size_kb": 1998,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "CS-121-docs-platform-implementation-phase-2",
       "created_at": "2026-08-24T19:30:05Z",
       "updated_at": "2026-10-07T23:15:04Z",
-      "pushed_at": "2026-12-14T23:57:34Z",
+      "pushed_at": "2026-12-21T13:51:00Z",
       "image_url": "https://opengraph.githubassets.com/59493b25d9ea8177f1bf445f4c0cb1aa63606d862f416401a56f37c55e4d09ff/DevArtsLab/city-scrapers-meetings-viewer"
     },
     {
@@ -1169,162 +1499,54 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 214,
+      "size_kb": 205,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "master",
       "created_at": "2026-10-15T09:18:10Z",
       "updated_at": "2026-11-26T02:35:46Z",
-      "pushed_at": "2026-12-14T23:56:27Z",
+      "pushed_at": "2026-12-21T13:50:13Z",
       "image_url": "https://opengraph.githubassets.com/62502030d02cd12f63f3d539fcaacb3f50c7c110ce9966fe8a1d4c0f0d4dfc08/DevArtsLab/c-track"
     },
     {
-      "name": "agent-skills",
-      "full_name": "DevArtsLab/agent-skills",
+      "name": "saystop",
+      "full_name": "DevArtsLab/saystop",
       "owner": "DevArtsLab",
       "owner_type": "Organization",
-      "display_name": "Agent Skills",
-      "description": "DevArts Lab agent skill library - SKILL.md skills for AI coding assistants",
-      "url": "https://github.com/DevArtsLab/agent-skills",
+      "display_name": "Saystop",
+      "description": "A floating stop button for macOS say speech output",
+      "url": "https://github.com/DevArtsLab/saystop",
       "visibility": "public",
       "category": "project",
       "featured": false,
       "tags": [
-        "agent-skills",
-        "ai-agents",
-        "devin"
+        "cli",
+        "homebrew",
+        "macos",
+        "say",
+        "swift",
+        "tts"
       ],
-      "primary_language": "Python",
+      "primary_language": "Swift",
       "languages": [
         {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 19983,
-          "percentage": 70.9
+          "name": "Swift",
+          "color": "#F05138",
+          "bytes": 14698,
+          "percentage": 82.54
         },
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 8201,
-          "percentage": 29.1
-        }
-      ],
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 297,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-10-27T06:33:40Z",
-      "updated_at": "2026-11-26T02:35:43Z",
-      "pushed_at": "2026-12-14T21:58:39Z",
-      "image_url": "https://opengraph.githubassets.com/aa139c3f51fccd7fda709003c46ed52e122496f33309bb8ee94e3b2df62077bc/DevArtsLab/agent-skills"
-    },
-    {
-      "name": "tool-review-watch",
-      "full_name": "DevArtsLab/tool-review-watch",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Tool Review Watch",
-      "url": "https://github.com/DevArtsLab/tool-review-watch",
-      "visibility": "public",
-      "category": "tool",
-      "featured": false,
-      "tags": [],
-      "primary_language": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 32333,
-          "percentage": 98.16
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 419,
-          "percentage": 1.27
+          "bytes": 2032,
+          "percentage": 11.41
         },
         {
           "name": "Makefile",
           "color": "#427819",
-          "bytes": 186,
-          "percentage": 0.56
-        }
-      ],
-      "license": "MIT",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 49,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-12-14T12:57:31Z",
-      "updated_at": "2026-12-14T13:58:15Z",
-      "pushed_at": "2026-12-14T15:04:10Z",
-      "image_url": "https://opengraph.githubassets.com/40beec64b85cf3cf40ec704336762c125576fd6bb7763d48a78cb8d69287bacf/DevArtsLab/tool-review-watch"
-    },
-    {
-      "name": "project-blueprint",
-      "full_name": "DevArtsLab/project-blueprint",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Project Blueprint",
-      "description": "Project boilerplate for new DevArts Lab repos - .agents/ config, agent conventions, env resolution via workspace store",
-      "url": "https://github.com/DevArtsLab/project-blueprint",
-      "visibility": "public",
-      "category": "project",
-      "featured": false,
-      "tags": [
-        "boilerplate",
-        "copier",
-        "project-template"
-      ],
-      "primary_language": "TypeScript",
-      "languages": [
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 25462,
-          "percentage": 62.3
-        },
-        {
-          "name": "Jinja",
-          "color": "#a52a22",
-          "bytes": 9023,
-          "percentage": 22.08
-        },
-        {
-          "name": "CSS",
-          "color": "#663399",
-          "bytes": 4682,
-          "percentage": 11.46
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 1459,
-          "percentage": 3.57
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 152,
-          "percentage": 0.37
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 94,
-          "percentage": 0.23
+          "bytes": 1078,
+          "percentage": 6.05
         }
       ],
       "license": "MIT",
@@ -1332,15 +1554,209 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 47,
+      "size_kb": 34,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
       "default_branch": "main",
-      "created_at": "2026-10-30T07:22:29Z",
-      "updated_at": "2026-12-06T11:22:23Z",
-      "pushed_at": "2026-12-12T22:23:17Z",
-      "image_url": "https://opengraph.githubassets.com/4fad1cbd084392d4ff8d3acf7f84b4f29533885f3b6e8d1bbcbccdbace25a054/DevArtsLab/project-blueprint"
+      "created_at": "2026-10-15T07:18:10Z",
+      "updated_at": "2026-10-16T09:38:53Z",
+      "pushed_at": "2026-12-20T07:53:36Z",
+      "latest_release": {
+        "tag": "v0.3.1",
+        "published_at": "2026-10-16T09:39:01Z"
+      },
+      "image_url": "https://opengraph.githubassets.com/5dd7ee74c9b8aecef28c24193bcf56cec472216e329202f32b90fde5b7560375/DevArtsLab/saystop"
+    },
+    {
+      "name": "devartslab-media",
+      "full_name": "DevArtsLab/devartslab-media",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Devartslab Media",
+      "description": "Media asset host: public R2 bucket + Worker serving share links at media.devartslab.com - noindex headers",
+      "url": "https://github.com/DevArtsLab/devartslab-media",
+      "homepage": "https://media.devartslab.com",
+      "visibility": "public",
+      "category": "org-infra",
+      "featured": false,
+      "tags": [
+        "cloudflare-workers",
+        "media-hosting",
+        "r2"
+      ],
+      "primary_language": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 1883,
+          "percentage": 81.94
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 415,
+          "percentage": 18.06
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 7,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "master",
+      "created_at": "2026-11-16T20:14:44Z",
+      "updated_at": "2026-11-26T02:35:39Z",
+      "pushed_at": "2026-12-20T07:44:18Z",
+      "image_url": "https://opengraph.githubassets.com/f5b109adb41b2b98db3dcedc4ce1f945de49a07e960b7d0f659e03b6c9fe5966/DevArtsLab/devartslab-media"
+    },
+    {
+      "name": "foundation",
+      "full_name": "DevArtsLab/foundation",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Foundation",
+      "description": "Decisions, contracts, and procedures governing every DevArts Lab repository and client application. Typed document store - decisions, concepts, reference, guides. Documentation only: no code, templates, or configuration.",
+      "url": "https://github.com/DevArtsLab/foundation",
+      "homepage": "https://train.devartslab.com",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [
+        "ai-agents",
+        "architecture",
+        "cloudflare",
+        "documentation",
+        "governance"
+      ],
+      "languages": [],
+      "license": "CC-BY-4.0",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 650,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "v1",
+      "created_at": "2026-10-22T02:50:30Z",
+      "updated_at": "2026-11-12T07:02:24Z",
+      "pushed_at": "2026-12-20T02:39:31Z",
+      "image_url": "https://opengraph.githubassets.com/be73c1634d8f526f7d48a258af5021eefbc80866ad967fb4638317cfcdb9a405/DevArtsLab/foundation"
+    },
+    {
+      "name": "lab-blueprint",
+      "full_name": "DevArtsLab/lab-blueprint",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Lab Blueprint",
+      "description": "Copier template for lab meta-repos: parent-folder skeleton plus the agent machinery that governs child repos",
+      "url": "https://github.com/DevArtsLab/lab-blueprint",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [],
+      "primary_language": "Shell",
+      "languages": [
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 11273,
+          "percentage": 95.51
+        },
+        {
+          "name": "Jinja",
+          "color": "#a52a22",
+          "bytes": 530,
+          "percentage": 4.49
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 14,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "master",
+      "created_at": "2026-12-17T20:30:49Z",
+      "updated_at": "2026-12-17T20:34:55Z",
+      "pushed_at": "2026-12-20T02:18:26Z",
+      "image_url": "https://opengraph.githubassets.com/9b58cd48366e47146f7ef2863f2a99f2fad27b124a6315f431dfbec9b1a883ae/DevArtsLab/lab-blueprint"
+    },
+    {
+      "name": "renovate-config",
+      "full_name": "DevArtsLab/renovate-config",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Renovate Config",
+      "description": "Shared Renovate preset + self-hosted runner for the DevArtsLab fleet",
+      "url": "https://github.com/DevArtsLab/renovate-config",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [],
+      "primary_language": "Makefile",
+      "languages": [
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "bytes": 84,
+          "percentage": 100.0
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 5,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-12-05T05:49:16Z",
+      "updated_at": "2026-12-07T11:52:13Z",
+      "pushed_at": "2026-12-20T02:15:23Z",
+      "image_url": "https://opengraph.githubassets.com/8799eaf7d9ba23b9bf83034a131c3fafd8e832e5a70ec74b11ee1b6c18c51f6b/DevArtsLab/renovate-config"
+    },
+    {
+      "name": "documents",
+      "full_name": "DevArtsLab/documents",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Documents",
+      "description": "Documents for DevArts Lab",
+      "url": "https://github.com/DevArtsLab/documents",
+      "homepage": "https://train.devartslab.com",
+      "visibility": "public",
+      "category": "project",
+      "featured": false,
+      "tags": [
+        "git-crypt"
+      ],
+      "languages": [],
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 6,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "master",
+      "created_at": "2026-11-12T01:17:53Z",
+      "updated_at": "2026-11-12T02:42:20Z",
+      "pushed_at": "2026-12-20T02:10:50Z",
+      "image_url": "https://opengraph.githubassets.com/e2df7df4e71586e405fb00afe46bbb9ffd8b8395efc8a6db3e1cc7c3a7b68cd7/DevArtsLab/documents"
     },
     {
       "name": "ai-starter-kits",
@@ -1402,49 +1818,6 @@
       "updated_at": "2026-10-29T11:08:31Z",
       "pushed_at": "2026-12-12T00:49:06Z",
       "image_url": "https://opengraph.githubassets.com/040bf144c8d764e8da7d319a2f1ea936b9c5198f2e74a88a2a889e62498fb64c/DevArtsLab/ai-starter-kits"
-    },
-    {
-      "name": "vault-cli",
-      "full_name": "DevArtsLab/vault-cli",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Vault Cli",
-      "description": "Secure file encryption CLI tool",
-      "url": "https://github.com/DevArtsLab/vault-cli",
-      "visibility": "public",
-      "category": "project",
-      "featured": false,
-      "tags": [
-        "cli",
-        "cryptography",
-        "encryption",
-        "file-encryption",
-        "python",
-        "security",
-        "typer"
-      ],
-      "primary_language": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 4919,
-          "percentage": 100.0
-        }
-      ],
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 95,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-09-27T17:19:58Z",
-      "updated_at": "2026-11-09T07:08:15Z",
-      "pushed_at": "2026-12-07T18:03:17Z",
-      "image_url": "https://opengraph.githubassets.com/495eb8485cfb847ede0007acfb827680df7eacc93b8b929783e285aea2a63b64/DevArtsLab/vault-cli"
     },
     {
       "name": "ecommerce",
@@ -1581,42 +1954,6 @@
       "updated_at": "2026-10-31T18:15:58Z",
       "pushed_at": "2026-12-07T05:28:35Z",
       "image_url": "https://opengraph.githubassets.com/d35d4cc6799dcde17d4a0a21ea3c485bf4c1d88ea8b992f212dbf0aff2e6392c/AmirhosseinOlyaei/image-generator-with-upload"
-    },
-    {
-      "name": "renovate-config",
-      "full_name": "DevArtsLab/renovate-config",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Renovate Config",
-      "description": "Shared Renovate preset + self-hosted runner for the DevArtsLab fleet",
-      "url": "https://github.com/DevArtsLab/renovate-config",
-      "visibility": "public",
-      "category": "project",
-      "featured": false,
-      "tags": [],
-      "primary_language": "Makefile",
-      "languages": [
-        {
-          "name": "Makefile",
-          "color": "#427819",
-          "bytes": 84,
-          "percentage": 100.0
-        }
-      ],
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 4,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-12-05T05:49:16Z",
-      "updated_at": "2026-12-07T11:52:13Z",
-      "pushed_at": "2026-12-05T07:12:58Z",
-      "image_url": "https://opengraph.githubassets.com/8799eaf7d9ba23b9bf83034a131c3fafd8e832e5a70ec74b11ee1b6c18c51f6b/DevArtsLab/renovate-config"
     },
     {
       "name": "devartslab-durable-state",
@@ -1904,53 +2241,6 @@
       "image_url": "https://opengraph.githubassets.com/49614373f5d6e7253542d9ad7445a86598462a323f0c545db796c99fcebf6973/DevArtsLab/american-community-network"
     },
     {
-      "name": "devartslab-media",
-      "full_name": "DevArtsLab/devartslab-media",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Devartslab Media",
-      "description": "Media asset host: public R2 bucket + Worker serving share links at media.devartslab.com - noindex headers",
-      "url": "https://github.com/DevArtsLab/devartslab-media",
-      "homepage": "https://media.devartslab.com",
-      "visibility": "public",
-      "category": "org-infra",
-      "featured": false,
-      "tags": [
-        "cloudflare-workers",
-        "media-hosting",
-        "r2"
-      ],
-      "primary_language": "JavaScript",
-      "languages": [
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 1883,
-          "percentage": 81.94
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 415,
-          "percentage": 18.06
-        }
-      ],
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 6,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "master",
-      "created_at": "2026-11-16T20:14:44Z",
-      "updated_at": "2026-11-26T02:35:39Z",
-      "pushed_at": "2026-11-25T18:10:57Z",
-      "image_url": "https://opengraph.githubassets.com/f5b109adb41b2b98db3dcedc4ce1f945de49a07e960b7d0f659e03b6c9fe5966/DevArtsLab/devartslab-media"
-    },
-    {
       "name": "neuro-san-studio",
       "full_name": "DevArtsLab/neuro-san-studio",
       "owner": "DevArtsLab",
@@ -2078,41 +2368,6 @@
       "image_url": "https://opengraph.githubassets.com/76048c5d4eadd2fb44c4f0b483d0b5ab246635e3e765e108abb9abd7928e8dec/AmirhosseinOlyaei/payment-system"
     },
     {
-      "name": "foundation",
-      "full_name": "DevArtsLab/foundation",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Foundation",
-      "description": "Decisions, contracts, and procedures governing every DevArts Lab repository and client application. Typed document store - decisions, concepts, reference, guides. Documentation only: no code, templates, or configuration.",
-      "url": "https://github.com/DevArtsLab/foundation",
-      "homepage": "https://train.devartslab.com",
-      "visibility": "public",
-      "category": "project",
-      "featured": false,
-      "tags": [
-        "ai-agents",
-        "architecture",
-        "cloudflare",
-        "documentation",
-        "governance"
-      ],
-      "languages": [],
-      "license": "CC-BY-4.0",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 542,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "v1",
-      "created_at": "2026-10-22T02:50:30Z",
-      "updated_at": "2026-11-12T07:02:24Z",
-      "pushed_at": "2026-11-16T20:34:22Z",
-      "image_url": "https://opengraph.githubassets.com/be73c1634d8f526f7d48a258af5021eefbc80866ad967fb4638317cfcdb9a405/DevArtsLab/foundation"
-    },
-    {
       "name": "devarts-business",
       "full_name": "DevArtsLab/devarts-business",
       "owner": "DevArtsLab",
@@ -2195,36 +2450,6 @@
       "updated_at": "2026-11-13T05:22:42Z",
       "pushed_at": "2026-11-13T05:18:46Z",
       "image_url": "https://opengraph.githubassets.com/c85a86596a6a6bb617ca95bee6fb88b9e5f9b7888158effbc248da1cec5f0c96/AmirhosseinOlyaei/react-todo"
-    },
-    {
-      "name": "documents",
-      "full_name": "DevArtsLab/documents",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Documents",
-      "description": "Documents for DevArts Lab",
-      "url": "https://github.com/DevArtsLab/documents",
-      "homepage": "https://train.devartslab.com",
-      "visibility": "public",
-      "category": "project",
-      "featured": false,
-      "tags": [
-        "git-crypt"
-      ],
-      "languages": [],
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 6,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "master",
-      "created_at": "2026-11-12T01:17:53Z",
-      "updated_at": "2026-11-12T02:42:20Z",
-      "pushed_at": "2026-11-12T02:41:21Z",
-      "image_url": "https://opengraph.githubassets.com/e2df7df4e71586e405fb00afe46bbb9ffd8b8395efc8a6db3e1cc7c3a7b68cd7/DevArtsLab/documents"
     },
     {
       "name": "team-carnival-the-craigslist-rebuild",
@@ -3152,65 +3377,6 @@
       "updated_at": "2026-11-26T02:35:54Z",
       "pushed_at": "2026-10-16T09:39:10Z",
       "image_url": "https://opengraph.githubassets.com/71d5363a829db33ee3b1431c40555151d8e9a5179e96a0e87b736ab9a4ab663b/DevArtsLab/homebrew-tap"
-    },
-    {
-      "name": "saystop",
-      "full_name": "DevArtsLab/saystop",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Saystop",
-      "description": "A floating stop button for macOS say speech output",
-      "url": "https://github.com/DevArtsLab/saystop",
-      "visibility": "public",
-      "category": "project",
-      "featured": false,
-      "tags": [
-        "cli",
-        "homebrew",
-        "macos",
-        "say",
-        "swift",
-        "tts"
-      ],
-      "primary_language": "Swift",
-      "languages": [
-        {
-          "name": "Swift",
-          "color": "#F05138",
-          "bytes": 14698,
-          "percentage": 82.54
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 2032,
-          "percentage": 11.41
-        },
-        {
-          "name": "Makefile",
-          "color": "#427819",
-          "bytes": 1078,
-          "percentage": 6.05
-        }
-      ],
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 33,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-10-15T07:18:10Z",
-      "updated_at": "2026-10-16T09:38:53Z",
-      "pushed_at": "2026-10-16T09:38:51Z",
-      "latest_release": {
-        "tag": "v0.3.1",
-        "published_at": "2026-10-16T09:39:01Z"
-      },
-      "image_url": "https://opengraph.githubassets.com/5dd7ee74c9b8aecef28c24193bcf56cec472216e329202f32b90fde5b7560375/DevArtsLab/saystop"
     },
     {
       "name": "ctd-react-numberGuessingAssignment",
