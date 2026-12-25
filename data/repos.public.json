@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T12:45:51.904613Z",
+  "generated_at": "2026-12-25T13:47:09.582204Z",
   "generator": {
     "name": "tool-github-export",
     "version": "0.1.0"
@@ -20,12 +20,70 @@
     "public": 142,
     "private": 0,
     "by_category": {
-      "project": 127,
       "tool": 9,
+      "project": 127,
       "org-infra": 6
     }
   },
   "repositories": [
+    {
+      "name": "tool-universal-ai-config",
+      "full_name": "DevArtsLab/tool-universal-ai-config",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "Tool Universal Ai Config",
+      "description": "Unified configuration management for AI agents across multiple providers",
+      "url": "https://github.com/DevArtsLab/tool-universal-ai-config",
+      "homepage": "https://pypi.org/project/universal-ai-config",
+      "visibility": "public",
+      "category": "tool",
+      "featured": false,
+      "tags": [
+        "ai",
+        "ai-agents",
+        "claude",
+        "configuration",
+        "developer-tools",
+        "devin",
+        "mcp",
+        "python",
+        "tool",
+        "windsurf"
+      ],
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 226432,
+          "percentage": 93.22
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 16467,
+          "percentage": 6.78
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 203,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-08-08T00:59:11Z",
+      "updated_at": "2026-11-09T13:57:26Z",
+      "pushed_at": "2026-12-25T13:37:22Z",
+      "latest_release": {
+        "tag": "v0.4.0",
+        "published_at": "2026-11-03T00:17:51Z"
+      },
+      "image_url": "https://opengraph.githubassets.com/6644f1a6fb3c1c28598540c6dfd727e6484373e5eb90c703a5e07a9695d67c00/DevArtsLab/tool-universal-ai-config"
+    },
     {
       "name": "agent-skills",
       "full_name": "DevArtsLab/agent-skills",
@@ -48,13 +106,13 @@
           "name": "Python",
           "color": "#3572A5",
           "bytes": 63946,
-          "percentage": 74.64
+          "percentage": 72.94
         },
         {
           "name": "Shell",
           "color": "#89e051",
-          "bytes": 21721,
-          "percentage": 25.36
+          "bytes": 23729,
+          "percentage": 27.06
         }
       ],
       "license": "MIT",
@@ -69,8 +127,64 @@
       "default_branch": "main",
       "created_at": "2026-10-27T06:33:40Z",
       "updated_at": "2026-11-26T02:35:43Z",
-      "pushed_at": "2026-12-25T12:38:00Z",
+      "pushed_at": "2026-12-25T13:23:24Z",
       "image_url": "https://opengraph.githubassets.com/aa139c3f51fccd7fda709003c46ed52e122496f33309bb8ee94e3b2df62077bc/DevArtsLab/agent-skills"
+    },
+    {
+      "name": "tool-github-export",
+      "full_name": "DevArtsLab/tool-github-export",
+      "owner": "DevArtsLab",
+      "owner_type": "Organization",
+      "display_name": "GitHub Export",
+      "description": "Export GitHub repository metadata to versioned JSON for downstream consumers (directory, portfolio, resume builder)",
+      "url": "https://github.com/DevArtsLab/tool-github-export",
+      "visibility": "public",
+      "category": "tool",
+      "featured": true,
+      "tags": [
+        "cli",
+        "developer-tools",
+        "github-api",
+        "graphql",
+        "json",
+        "python",
+        "tool"
+      ],
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 34728,
+          "percentage": 62.0
+        },
+        {
+          "name": "TypeScript",
+          "color": "#3178c6",
+          "bytes": 21201,
+          "percentage": 37.85
+        },
+        {
+          "name": "Makefile",
+          "color": "#427819",
+          "bytes": 84,
+          "percentage": 0.15
+        }
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "size_kb": 395,
+      "is_fork": false,
+      "is_archived": false,
+      "is_template": false,
+      "default_branch": "main",
+      "created_at": "2026-10-03T23:50:19Z",
+      "updated_at": "2026-11-12T01:35:33Z",
+      "pushed_at": "2026-12-25T13:19:33Z",
+      "image_url": "https://opengraph.githubassets.com/2bce02e13e85ad4890f1bf7edf14cfdd148d0e3f741fbfdd5452c3c021f17de8/DevArtsLab/tool-github-export"
     },
     {
       "name": "voice-quote",
@@ -142,7 +256,7 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 16323,
+      "size_kb": 16326,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
@@ -151,62 +265,6 @@
       "updated_at": "2026-11-09T10:16:36Z",
       "pushed_at": "2026-12-25T12:33:19Z",
       "image_url": "https://opengraph.githubassets.com/2f55fba38f5609be100a23429ea8b77f349c42758a395aa60e61f9e2a06816ff/DevArtsLab/voice-quote"
-    },
-    {
-      "name": "tool-github-export",
-      "full_name": "DevArtsLab/tool-github-export",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "GitHub Export",
-      "description": "Export GitHub repository metadata to versioned JSON for downstream consumers (directory, portfolio, resume builder)",
-      "url": "https://github.com/DevArtsLab/tool-github-export",
-      "visibility": "public",
-      "category": "tool",
-      "featured": true,
-      "tags": [
-        "cli",
-        "developer-tools",
-        "github-api",
-        "graphql",
-        "json",
-        "python",
-        "tool"
-      ],
-      "primary_language": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 34728,
-          "percentage": 62.0
-        },
-        {
-          "name": "TypeScript",
-          "color": "#3178c6",
-          "bytes": 21201,
-          "percentage": 37.85
-        },
-        {
-          "name": "Makefile",
-          "color": "#427819",
-          "bytes": 84,
-          "percentage": 0.15
-        }
-      ],
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 393,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-10-03T23:50:19Z",
-      "updated_at": "2026-11-12T01:35:33Z",
-      "pushed_at": "2026-12-25T12:29:05Z",
-      "image_url": "https://opengraph.githubassets.com/2bce02e13e85ad4890f1bf7edf14cfdd148d0e3f741fbfdd5452c3c021f17de8/DevArtsLab/tool-github-export"
     },
     {
       "name": "project-blueprint",
@@ -268,7 +326,7 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 100,
+      "size_kb": 103,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
@@ -329,7 +387,7 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 1953,
+      "size_kb": 1954,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
@@ -376,7 +434,7 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "size_kb": 147,
+      "size_kb": 179,
       "is_fork": false,
       "is_archived": false,
       "is_template": false,
@@ -1955,64 +2013,6 @@
       "updated_at": "2026-10-07T23:15:04Z",
       "pushed_at": "2026-12-25T01:41:08Z",
       "image_url": "https://opengraph.githubassets.com/59493b25d9ea8177f1bf445f4c0cb1aa63606d862f416401a56f37c55e4d09ff/DevArtsLab/city-scrapers-meetings-viewer"
-    },
-    {
-      "name": "tool-universal-ai-config",
-      "full_name": "DevArtsLab/tool-universal-ai-config",
-      "owner": "DevArtsLab",
-      "owner_type": "Organization",
-      "display_name": "Tool Universal Ai Config",
-      "description": "Unified configuration management for AI agents across multiple providers",
-      "url": "https://github.com/DevArtsLab/tool-universal-ai-config",
-      "homepage": "https://pypi.org/project/universal-ai-config",
-      "visibility": "public",
-      "category": "tool",
-      "featured": false,
-      "tags": [
-        "ai",
-        "ai-agents",
-        "claude",
-        "configuration",
-        "developer-tools",
-        "devin",
-        "mcp",
-        "python",
-        "tool",
-        "windsurf"
-      ],
-      "primary_language": "Python",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 226432,
-          "percentage": 93.22
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 16467,
-          "percentage": 6.78
-        }
-      ],
-      "license": "MIT",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 0,
-      "open_issues": 0,
-      "size_kb": 203,
-      "is_fork": false,
-      "is_archived": false,
-      "is_template": false,
-      "default_branch": "main",
-      "created_at": "2026-08-08T00:59:11Z",
-      "updated_at": "2026-11-09T13:57:26Z",
-      "pushed_at": "2026-12-25T01:41:01Z",
-      "latest_release": {
-        "tag": "v0.4.0",
-        "published_at": "2026-11-03T00:17:51Z"
-      },
-      "image_url": "https://opengraph.githubassets.com/6644f1a6fb3c1c28598540c6dfd727e6484373e5eb90c703a5e07a9695d67c00/DevArtsLab/tool-universal-ai-config"
     },
     {
       "name": "virtual-screener-ai-drug-discovery",
