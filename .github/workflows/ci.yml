@@ -1,10 +1,6 @@
 name: ci
 
-on:
-  push:
-    paths-ignore:
-      - "data/**"
-  pull_request:
+on: [push, pull_request]
 
 permissions:
   contents: read
