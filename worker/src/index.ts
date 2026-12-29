@@ -138,9 +138,15 @@ export default {
 // Router
 // ---------------------------------------------------------------------------
 
+function stripTrailingSlashes(value: string): string {
+  let end = value.length;
+  while (end > 0 && value[end - 1] === "/") end -= 1;
+  return value.slice(0, end);
+}
+
 async function route(request: Request, env: Env, authed: boolean): Promise<Response> {
   const url = new URL(request.url);
-  const path = url.pathname.replace(/\/+$/, "") || "/";
+  const path = stripTrailingSlashes(url.pathname) || "/";
 
   if (path === "/") return browse(request, env, url, "/browse", "/");
   if (path === "/v1") return index(env);
@@ -384,16 +390,32 @@ async function sync(env: Env): Promise<Response> {
 // ---------------------------------------------------------------------------
 
 function authorized(request: Request, env: Env): boolean {
-  const m = (request.headers.get("Authorization") ?? "").match(/^(\S+)\s+(.+)$/);
-  if (!m) return false;
+  const authorization = request.headers.get("Authorization") ?? "";
+  let schemeEnd = 0;
+  while (
+    schemeEnd < authorization.length &&
+    authorization[schemeEnd] !== " " &&
+    authorization[schemeEnd] !== "\t"
+  ) {
+    schemeEnd += 1;
+  }
+  let credentialsStart = schemeEnd;
+  while (
+    credentialsStart < authorization.length &&
+    (authorization[credentialsStart] === " " || authorization[credentialsStart] === "\t")
+  ) {
+    credentialsStart += 1;
+  }
+  if (schemeEnd === 0 || credentialsStart >= authorization.length) return false;
+  const credentials = authorization.slice(credentialsStart);
   let token = "";
-  const scheme = m[1].toLowerCase();
+  const scheme = authorization.slice(0, schemeEnd).toLowerCase();
   if (scheme === "bearer") {
-    token = m[2];
+    token = credentials;
   } else if (scheme === "basic") {
     // browsers prompt for user:pass; accept the password as the token
     try {
-      token = atob(m[2]).split(":").slice(1).join(":");
+      token = atob(credentials).split(":").slice(1).join(":");
     } catch {
       token = "";
     }
