@@ -1,0 +1,3 @@
+# data/repos.public.json is the intentional public export artifact documented in
+# README.md and schemas/repos.schema.json; data/.gitkeep keeps the output path present.
+allow:runtime-dir:data/
