@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "description": "Serve tool-github-export artifacts as a filtered JSON API on data.devartslab.com",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "dev": "wrangler dev --live-reload",
     "deploy": "wrangler deploy",
